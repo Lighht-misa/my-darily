@@ -5,7 +5,7 @@
 > ##### 我认为我爸这样是因为他总是在抱怨着生活中的一切 好多东西写不出来了应该当时写的 我只能记得一些比较重要想法：我不应该总是抱怨生活 我这个没有那个没有 我应该感恩生活赋予我的一切  路上拍了一些图片
 > 
 > ![weather](https://github.com/Lighht-misa/my-darily/blob/main/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20250901211035_16.jpg?raw=true) 
-> ！[weather](https://github.com/Lighht-misa/my-darily/blob/main/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20250901211035_17.jpg?raw=true) 
+> ![weather](https://github.com/Lighht-misa/my-darily/blob/main/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20250901211035_17.jpg?raw=true) 
 > ##### 今天解决了一个大问题那就是我安装上了酷狗 虽然有些瑕疵吧  
 > ![linux](https://github.com/Lighht-misa/my-darily/blob/main/images/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20250901211035_15.jpg?raw=true)
 > ##### 今天羊姐跟我分享她在西湖拍的图片  
